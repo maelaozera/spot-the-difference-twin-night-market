@@ -1,0 +1,41 @@
+/* Pasar Malam Kembar — page shell. The game itself is one canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #171233;
+  background-image: radial-gradient(1100px 620px at 50% -10%, #34246e 0%, #171233 62%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+}
+
+#game {
+  width: min(1280px, 100%, calc((100vh - 20px) * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  display: block;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(255, 201, 92, 0.35);
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Read aloud by screen readers, never shown. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
